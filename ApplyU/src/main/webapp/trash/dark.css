@@ -1,0 +1,114 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: Arial, sans-serif;
+}
+
+body {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	min-height: 100vh;
+	background-color: #121212; /* dark background */
+	color: #e0e0e0; /* light text */
+	position: relative;
+}
+
+/* Space out the divs nicely */
+div {
+	margin: 10px 0;
+	text-align: center;
+}
+
+/* ----- Image Button in Top-Left Corner ----- */
+div:first-of-type {
+	position: fixed;
+	top: 10px;
+	left: 10px;
+}
+
+/* Button & Image styling */
+button {
+	background: none;
+	border: 1px solid #888; /* softer border for dark mode */
+	cursor: pointer;
+	padding: 8px 16px;
+	border-radius: 6px;
+	transition: background-color 0.3s, color 0.3s;
+	color: #e0e0e0;
+}
+
+div:first-of-type button {
+	padding: 0;
+	border: none;
+	background: none;
+}
+
+button:hover {
+	background-color: rgba(
+		255,
+		255,
+		255,
+		0.1
+	); /* subtle hover on dark background */
+}
+
+/* Image inside button */
+button img.lightDark {
+	width: 40px;
+	height: 40px;
+	vertical-align: middle;
+}
+
+/* ----- ApplyU Heading ----- */
+h1 {
+	font-size: 4em;
+	margin-bottom: 5px;
+	color: #fff; /* bright heading */
+}
+
+/* Subheading */
+h3 {
+	font-weight: 400;
+	color: #bbb; /* slightly muted for subheading */
+}
+
+/* Input styling */
+input {
+	margin-left: 10px;
+	padding: 5px 8px;
+	border: 1px solid #555;
+	border-radius: 4px;
+	background-color: #1e1e1e;
+	color: #e0e0e0;
+}
+
+input::placeholder {
+	color: #888; /* placeholder color for dark mode */
+}
+
+input[type="submit"] {
+	background-color: #333;
+	border: 1px solid #888;
+	color: #e0e0e0;
+	cursor: pointer;
+	padding: 8px 16px;
+	border-radius: 6px;
+	transition: background-color 0.3s, color 0.3s;
+	font-size: 16px;
+}
+
+input[type="submit"]:hover {
+	background-color: #555;
+}
+
+/* Form styling */
+form {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 15px;
+}

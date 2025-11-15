@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<title>ApplyU Login</title>
+		<script src="functions.js"></script>
+		<link
+			id="style"
+			rel="stylesheet"
+			type="text/css"
+			href="style.css" />
+	</head>
+	<body>
+		<div>
+			<button onclick="toggleDarkMode()">
+				<img
+					class="lightDark"
+					src="images/lightTheme.png"
+					alt="light/dark Theme button" />
+			</button>
+		</div>
+		<div>
+			<h1>ApplyU</h1>
+			<h3>Where your future begins ...</h3>
+			<br />
+		</div>
+		<div>
+			<form
+				onsubmit="return validate();"
+				action="mainPage.jsp"
+				method="post">
+				<table>
+					<tr>
+						<td>Email (User Name)</td>
+						<td>
+							<input
+								id="email"
+								type="text" />
+						</td>
+					</tr>
+					<tr>
+						<td>Password</td>
+						<td>
+							<input
+								id="password"
+								type="password" />
+						</td>
+					</tr>
+				</table>
+				<a href="mainPage.jsp">
+					<button type="submit">Log in</button>
+				</a>
+			</form>
+		</div>
+		<div>
+			<a href="accountInfo.jsp">
+				<button>Create Account?</button>
+			</a>
+		</div>
+	</body>
+</html>
